@@ -1,5 +1,4 @@
-## Open Chimera
-Then fetch the molecule you wanna work with, then go to
+Open Chimera then fetch the molecule you wanna work with, then go to
 file export scene and in the dropdown menu export it as
 an .obj file.
 
